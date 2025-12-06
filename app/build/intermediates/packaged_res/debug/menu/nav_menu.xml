@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/calculationFragment"
+        android:icon="@android:drawable/ic_menu_edit"
+        android:title="Calculation" />
+    <item
+        android:id="@+id/apartmentListFragment"
+        android:icon="@android:drawable/ic_menu_view"
+        android:title="Apartments and Invoices" />
+    <item
+        android:id="@+id/pastInvoicesFragment"
+        android:icon="@android:drawable/ic_menu_recent_history"
+        android:title="Past Invoices" />
+</menu>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Su Sayac Hesaplama</string>
+    <string name="onceki_sayac">Önceki Sayaç Değeri (m³)</string>
+    <string name="yeni_sayac">Yeni Sayaç Değeri (m³)</string>
+    <string name="birim_fiyat">Birim Fiyat (₺/m³)</string>
+    <string name="hesapla">Hesapla</string>
+    <string name="kullanilan_miktar">Kullanılan Miktar</string>
+    <string name="toplam_tutar">Toplam Tutar</string>
+</resources>
+

@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "com.balancetech.watermeterinvoice.app-merged_res-53:/xml_file_paths.xml.flat",
+        "source": "com.balancetech.watermeterinvoice.app-main-55:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.balancetech.watermeterinvoice.app-merged_res-53:/navigation_nav_graph.xml.flat",
+        "source": "com.balancetech.watermeterinvoice.app-main-55:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.balancetech.watermeterinvoice.app-merged_res-53:/layout_dialog_add_apartment.xml.flat",
+        "source": "com.balancetech.watermeterinvoice.app-main-55:/layout/dialog_add_apartment.xml"
+    },
+    {
+        "merged": "com.balancetech.watermeterinvoice.app-merged_res-53:/layout_fragment_calculation.xml.flat",
+        "source": "com.balancetech.watermeterinvoice.app-main-55:/layout/fragment_calculation.xml"
+    },
+    {
+        "merged": "com.balancetech.watermeterinvoice.app-merged_res-53:/menu_nav_menu.xml.flat",
+        "source": "com.balancetech.watermeterinvoice.app-main-55:/menu/nav_menu.xml"
+    },
+    {
+        "merged": "com.balancetech.watermeterinvoice.app-merged_res-53:/layout_item_apartment_invoice.xml.flat",
+        "source": "com.balancetech.watermeterinvoice.app-main-55:/layout/item_apartment_invoice.xml"
+    },
+    {
+        "merged": "com.balancetech.watermeterinvoice.app-merged_res-53:/xml_data_extraction_rules.xml.flat",
+        "source": "com.balancetech.watermeterinvoice.app-main-55:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.balancetech.watermeterinvoice.app-merged_res-53:/layout_activity_main.xml.flat",
+        "source": "com.balancetech.watermeterinvoice.app-main-55:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.balancetech.watermeterinvoice.app-merged_res-53:/layout_nav_header.xml.flat",
+        "source": "com.balancetech.watermeterinvoice.app-main-55:/layout/nav_header.xml"
+    },
+    {
+        "merged": "com.balancetech.watermeterinvoice.app-merged_res-53:/layout_item_invoice.xml.flat",
+        "source": "com.balancetech.watermeterinvoice.app-main-55:/layout/item_invoice.xml"
+    },
+    {
+        "merged": "com.balancetech.watermeterinvoice.app-merged_res-53:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.balancetech.watermeterinvoice.app-main-55:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.balancetech.watermeterinvoice.app-merged_res-53:/layout_fragment_past_invoices.xml.flat",
+        "source": "com.balancetech.watermeterinvoice.app-main-55:/layout/fragment_past_invoices.xml"
+    },
+    {
+        "merged": "com.balancetech.watermeterinvoice.app-merged_res-53:/drawable_ic_launcher.xml.flat",
+        "source": "com.balancetech.watermeterinvoice.app-main-55:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.balancetech.watermeterinvoice.app-merged_res-53:/layout_fragment_apartment_list.xml.flat",
+        "source": "com.balancetech.watermeterinvoice.app-main-55:/layout/fragment_apartment_list.xml"
+    },
+    {
+        "merged": "com.balancetech.watermeterinvoice.app-merged_res-53:/xml_backup_rules.xml.flat",
+        "source": "com.balancetech.watermeterinvoice.app-main-55:/xml/backup_rules.xml"
+    }
+]
